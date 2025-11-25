@@ -38,45 +38,45 @@ Docker provides **3 main types:**
 ### 1. Create a New Network
 docker network create -d <driver-name> <new-network-name>
 
-text
+ 
 - `-d` specifies the driver (bridge, overlay, etc.)
 
 **Example:**
 docker network create -d bridge mynetwork
 
-text
+ 
 
 ### 2. List All Networks
 docker network ls
 
-text
+ 
 Shows all existing networks (bridge, host, none, custom).
 
 ### 3. Inspect a Network
 docker network inspect <network-name>
 
-text
+ 
 Shows connected containers, IP ranges, and configurations.
 
 ### 4. Connect Container to Network
 docker network connect <network-name> <container-name>
 
-text
+ 
 
 **Or directly when running:**
 docker run --name <container-name> --network <network-name> <image-name>
 
-text
+ 
 
 ### 5. Disconnect Container from Network
 docker network disconnect <network-name> <container-name>
 
-text
+ 
 
 ### 6. Delete a Network
 docker network rm <network-name>
 
-text
+ 
 **Note:** Cannot delete if containers are still connected.
 
 ---
