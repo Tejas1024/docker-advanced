@@ -34,7 +34,7 @@ docker run -itd --name c1 --network my-bridge ubuntu
 Install ping to check connectivity
 apt install iputils-ping -y
 
-text
+ 
 
 ### Task Example:
 1. Create a bridge network with a container.
